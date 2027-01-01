@@ -1,7 +1,7 @@
 ---
 layout: page
 status: draft
-published: false
+published: true
 title: "Observability: Was machen die Systeme eigentlich gerade?"
 thumbnail: /assets/thumbnail/torg-serie.jpg
 author:

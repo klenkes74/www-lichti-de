@@ -1,7 +1,7 @@
 ---
 layout: page
 status: draft
-published: false
+published: true
 title: "KI nicht nur beim Bauen: KI in den Anwendungen"
 thumbnail: /assets/thumbnail/torg-serie.jpg
 author:

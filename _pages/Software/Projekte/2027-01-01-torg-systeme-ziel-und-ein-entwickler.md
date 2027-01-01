@@ -96,10 +96,14 @@ halten müssen.
 
 1. Ziel und Ausgangslage (dieser Artikel)
 2. [Der Entwicklungsprozess](./2027-01-02-torg-systeme-entwicklungsprozess.html)
-3. Tests und Pipeline
-4. Observability mit Metriken
-5. Nachrichten zwischen Self-contained Systems
-6. KI in den Anwendungen
-7. Fazit
+3. [Tests und Pipeline](./2027-01-03-torg-systeme-tests-und-pipeline.html)
+4. [Observability mit Metriken](./2027-01-04-torg-systeme-observability.html)
+5. [Nachrichten zwischen Self-contained Systems](./2027-01-05-torg-systeme-nachrichten-zwischen-scs.html)
+6. [KI in den Anwendungen](./2027-01-06-torg-systeme-ki-in-der-anwendung.html)
+7. [Fazit](./2027-01-07-torg-systeme-fazit.html)
 
-Der Code liegt öffentlich auf [GitHub](https://github.com/Paladins-Inn/torg).
+
+## Sourcecode
+
+Der Code liegt öffentlich auf [GitHub](https://github.com/Paladins-Inn/torg). 
+Es gibt ein weiteres privates Repository mit den geschützten Daten, das gegen die veröffentlichten Pakete baut.
