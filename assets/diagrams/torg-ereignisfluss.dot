@@ -1,0 +1,8 @@
+digraph G {
+  rankdir=LR; bgcolor="white"; pad=0.2;
+  node [shape=box, style="rounded,filled", fillcolor="#eef3f8", fontname="Helvetica", margin="0.25,0.18"];
+  edge [fontname="Helvetica", fontsize=11];
+  codex [label="Torg Codex"]; dcis [label="DCIS"]; cen [label="Core Earth News"];
+  codex -> dcis [label="Fraktionen, Cosms"];
+  dcis -> cen [label="Missionen, Briefings,\nBerichte, Agenten"];
+}
