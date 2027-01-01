@@ -1,7 +1,7 @@
 ---
 layout: page
 status: draft
-published: true
+published: false
 title: "Tests und Pipeline: Vertrauen ist gut, Gates sind besser"
 thumbnail: /assets/thumbnail/torg-serie.jpg
 author:

@@ -1,7 +1,7 @@
 ---
 layout: page
 status: draft
-published: true
+published: false
 title: "Der Entwicklungsprozess: Regeln für Menschen und Agenten"
 thumbnail: /assets/thumbnail/torg-serie.jpg
 author:

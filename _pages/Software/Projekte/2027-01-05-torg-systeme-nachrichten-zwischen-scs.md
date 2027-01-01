@@ -1,7 +1,7 @@
 ---
 layout: page
 status: draft
-published: true
+published: false
 title: "Nachrichten statt Aufrufe: Daten zwischen Self-contained Systems"
 thumbnail: /assets/thumbnail/torg-serie.jpg
 author:

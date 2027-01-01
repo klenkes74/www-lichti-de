@@ -1,7 +1,7 @@
 ---
 layout: page
 status: draft
-published: true
+published: false
 title: "Fazit: Was die KI kann, und was bei mir bleibt"
 thumbnail: /assets/thumbnail/torg-serie.jpg
 author:
