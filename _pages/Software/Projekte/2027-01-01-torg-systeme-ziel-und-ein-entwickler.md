@@ -40,6 +40,9 @@ Dafür gibt es jetzt drei Systeme:
 - [**DCIS**](https://dcis.torganized-play.org), das Delphi Council Information System, verwaltet Agenten, Fraktionen, Missionen, Briefings und Berichte.
 - [**Core Earth News** (CEN)](https://core-earth-news.de) ist ein Nachrichtenportal. Es macht aus den Ereignissen der Kampagne Artikel für die Spieler.
 
+Außerdem gibt es ein Kernmodul, das Funktionen für alle drei Systeme bereitstellt und die zentrale [Dokumentation](https://docs.paladins-inn.de/torg/) mit der [Arc42-](https://docs.paladins-inn.de/torg/arc42/index.html) und der Benutzer-Dokumentation.
+
+
 ## Der Anspruch
 
 Das ist ein Hobbyprojekt, aber kein Bastelprojekt. Die Systeme laufen produktiv, mit echten Nutzerdaten und Inhalten, die
