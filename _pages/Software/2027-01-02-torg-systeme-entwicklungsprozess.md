@@ -3,12 +3,13 @@ layout: page
 status: draft
 published: false
 title: "Der Entwicklungsprozess: Regeln für Menschen und Agenten"
+thumbnail: /assets/thumbnail/torg-serie.jpg
 author:
   display_name: klenkes74
   login: klenkes74
   email: roland@lichti.de
   url: ''
-date: '2027-01-03 09:00:00 +0100'
+date: '2027-01-02 09:00:00 +0100'
 categories:
 - Softwareschnipsel
 - Deutsch
@@ -19,7 +20,7 @@ tags:
 - KI
 comments: []
 ---
-Im [ersten Teil](./2027-01-02-torg-systeme-ziel-und-ein-entwickler.html) ging es darum, warum ich so viel an KI abgebe.
+Im [ersten Teil](./2027-01-01-torg-systeme-ziel-und-ein-entwickler.html) ging es darum, warum ich so viel an KI abgebe.
 Das funktioniert nur mit einem Prozess, der dem Agenten klare Grenzen setzt.
 
 <!--more-->

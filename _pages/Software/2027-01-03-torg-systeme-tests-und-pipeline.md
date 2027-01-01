@@ -3,12 +3,13 @@ layout: page
 status: draft
 published: false
 title: "Tests und Pipeline: Vertrauen ist gut, Gates sind besser"
+thumbnail: /assets/thumbnail/torg-serie.jpg
 author:
   display_name: klenkes74
   login: klenkes74
   email: roland@lichti.de
   url: ''
-date: '2027-01-04 09:00:00 +0100'
+date: '2027-01-03 09:00:00 +0100'
 categories:
 - Softwareschnipsel
 - Deutsch
@@ -19,7 +20,7 @@ tags:
 comments: []
 ---
 Wenn ein großer Teil des Codes von Agenten kommt
-([siehe Prozess](./2027-01-03-torg-systeme-entwicklungsprozess.html)), kann ich nicht jede Zeile so lesen, als hätte ich
+([siehe Prozess](./2027-01-02-torg-systeme-entwicklungsprozess.html)), kann ich nicht jede Zeile so lesen, als hätte ich
 sie selbst geschrieben. Die Prüfung muss automatisch sein.
 
 <!--more-->

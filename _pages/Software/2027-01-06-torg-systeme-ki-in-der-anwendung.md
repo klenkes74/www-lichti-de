@@ -3,12 +3,13 @@ layout: page
 status: draft
 published: false
 title: "KI nicht nur beim Bauen: KI in den Anwendungen"
+thumbnail: /assets/thumbnail/torg-serie.jpg
 author:
   display_name: klenkes74
   login: klenkes74
   email: roland@lichti.de
   url: ''
-date: '2027-01-07 09:00:00 +0100'
+date: '2027-01-06 09:00:00 +0100'
 categories:
 - Softwareschnipsel
 - Deutsch

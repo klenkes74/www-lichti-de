@@ -3,6 +3,7 @@ layout: page
 status: draft
 published: true
 title: "Drei Systeme, ein Entwickler: Warum ich auf KI setze"
+thumbnail: /assets/thumbnail/torg-serie.jpg
 author:
   display_name: klenkes74
   login: klenkes74

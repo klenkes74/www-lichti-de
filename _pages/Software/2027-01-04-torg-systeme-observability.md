@@ -3,12 +3,13 @@ layout: page
 status: draft
 published: false
 title: "Observability: Was machen die Systeme eigentlich gerade?"
+thumbnail: /assets/thumbnail/torg-serie.jpg
 author:
   display_name: klenkes74
   login: klenkes74
   email: roland@lichti.de
   url: ''
-date: '2027-01-05 09:00:00 +0100'
+date: '2027-01-04 09:00:00 +0100'
 categories:
 - Softwareschnipsel
 - Deutsch

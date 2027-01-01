@@ -3,12 +3,13 @@ layout: page
 status: draft
 published: false
 title: "Nachrichten statt Aufrufe: Daten zwischen Self-contained Systems"
+thumbnail: /assets/thumbnail/torg-serie.jpg
 author:
   display_name: klenkes74
   login: klenkes74
   email: roland@lichti.de
   url: ''
-date: '2027-01-06 09:00:00 +0100'
+date: '2027-01-05 09:00:00 +0100'
 categories:
 - Softwareschnipsel
 - Deutsch
@@ -55,7 +56,7 @@ Auf der Senderseite habe ich bewusst auf eine Outbox verzichtet. Gesendet wird n
 Broker genau dazwischen aus, ist das Ereignis weg. Weil jedes Ereignis den vollen Zustand trägt, heilt die nächste
 Änderung desselben Objekts die Lücke. Kommt keine, bleibt die Kopie veraltet. Dieses Restrisiko ist der Preis für
 deutlich weniger Technik. Die Zähler dazu stehen in den Dashboards aus dem Artikel über
-[Observability](./2027-01-05-torg-systeme-observability.html).
+[Observability](./2027-01-04-torg-systeme-observability.html).
 
 ## Auch innerhalb eines Systems
 

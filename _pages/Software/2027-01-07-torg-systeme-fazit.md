@@ -3,12 +3,13 @@ layout: page
 status: draft
 published: false
 title: "Fazit: Was die KI kann, und was bei mir bleibt"
+thumbnail: /assets/thumbnail/torg-serie.jpg
 author:
   display_name: klenkes74
   login: klenkes74
   email: roland@lichti.de
   url: ''
-date: '2027-01-08 09:00:00 +0100'
+date: '2027-01-07 09:00:00 +0100'
 categories:
 - Softwareschnipsel
 - Deutsch
@@ -24,12 +25,12 @@ Zum Abschluss der Serie: Hat sich der starke KI-Einsatz gelohnt?
 
 ## Rückblick
 
-- [Ziel und Ausgangslage](./2027-01-02-torg-systeme-ziel-und-ein-entwickler.html)
-- [Entwicklungsprozess](./2027-01-03-torg-systeme-entwicklungsprozess.html)
-- [Tests und Pipeline](./2027-01-04-torg-systeme-tests-und-pipeline.html)
-- [Observability](./2027-01-05-torg-systeme-observability.html)
-- [Nachrichten zwischen den Systemen](./2027-01-06-torg-systeme-nachrichten-zwischen-scs.html)
-- [KI in den Anwendungen](./2027-01-07-torg-systeme-ki-in-der-anwendung.html)
+- [Ziel und Ausgangslage](./2027-01-01-torg-systeme-ziel-und-ein-entwickler.html)
+- [Entwicklungsprozess](./2027-01-02-torg-systeme-entwicklungsprozess.html)
+- [Tests und Pipeline](./2027-01-03-torg-systeme-tests-und-pipeline.html)
+- [Observability](./2027-01-04-torg-systeme-observability.html)
+- [Nachrichten zwischen den Systemen](./2027-01-05-torg-systeme-nachrichten-zwischen-scs.html)
+- [KI in den Anwendungen](./2027-01-06-torg-systeme-ki-in-der-anwendung.html)
 
 ## Was gut funktioniert hat
 
