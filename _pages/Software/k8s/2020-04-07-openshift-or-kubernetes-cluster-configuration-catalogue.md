@@ -1,4 +1,6 @@
 ---
+redirect_from:
+- /Software/2020-04-07-openshift-or-kubernetes-cluster-configuration-catalogue.html
 layout: page
 status: publish
 published: true

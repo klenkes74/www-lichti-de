@@ -1,4 +1,6 @@
 ---
+redirect_from:
+- /Software/2021-05-24-logging-in-java-ii.html
 layout: page
 status: publish
 published: true

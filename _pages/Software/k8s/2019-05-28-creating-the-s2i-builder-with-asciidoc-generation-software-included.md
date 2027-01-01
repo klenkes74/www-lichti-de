@@ -1,4 +1,6 @@
 ---
+redirect_from:
+- /Software/2019-05-28-creating-the-s2i-builder-with-asciidoc-generation-software-included.html
 layout: page
 status: publish
 published: true

@@ -1,4 +1,6 @@
 ---
+redirect_from:
+- /Software/2019-05-29-creating-the-documentation-site.html
 layout: page
 status: publish
 published: true

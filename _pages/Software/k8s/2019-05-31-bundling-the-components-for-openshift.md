@@ -1,4 +1,6 @@
 ---
+redirect_from:
+- /Software/2019-05-31-bundling-the-components-for-openshift.html
 layout: page
 status: publish
 published: true

@@ -1,4 +1,6 @@
 ---
+redirect_from:
+- /Software/2019-05-28-providing-documentation-the-openshift-way.html
 layout: page
 status: publish
 published: true

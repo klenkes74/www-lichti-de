@@ -1,4 +1,6 @@
 ---
+redirect_from:
+- /Software/2021-10-23-okd-cluster-bei-hetzner.html
 layout: page
 status: publish
 published: true

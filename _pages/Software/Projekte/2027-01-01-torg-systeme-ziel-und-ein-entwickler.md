@@ -1,4 +1,6 @@
 ---
+redirect_from:
+- /Software/2027-01-01-torg-systeme-ziel-und-ein-entwickler.html
 layout: page
 status: draft
 published: true
@@ -93,7 +95,7 @@ halten müssen.
 ## Die Serie
 
 1. Ziel und Ausgangslage (dieser Artikel)
-2. Der Entwicklungsprozess
+2. [Der Entwicklungsprozess](./2027-01-02-torg-systeme-entwicklungsprozess.html)
 3. Tests und Pipeline
 4. Observability mit Metriken
 5. Nachrichten zwischen Self-contained Systems

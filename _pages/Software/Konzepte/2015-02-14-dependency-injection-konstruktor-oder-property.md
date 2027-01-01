@@ -1,4 +1,6 @@
 ---
+redirect_from:
+- /Software/2015-02-14-dependency-injection-konstruktor-oder-property.html
 layout: page
 status: publish
 published: true

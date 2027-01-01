@@ -1,4 +1,6 @@
 ---
+redirect_from:
+- /Software/2025-09-27-neuer-cluster-und-webseiten.html
 layout: page
 title: Und wieder einmal ein neuer Cluster und Webseiten
 thumbnail: /assets/thumbnail/rz-768x432.jpg

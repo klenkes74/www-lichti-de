@@ -1,4 +1,6 @@
 ---
+redirect_from:
+- /Software/2013-03-31-lesbarer-quellcode-eine-frage-des-geschmacks.html
 layout: page
 status: publish
 published: true

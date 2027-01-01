@@ -1,4 +1,6 @@
 ---
+redirect_from:
+- /Software/2013-06-09-konstruktoren-factory-oder-builder-wie-entstehen-objekte.html
 layout: page
 status: publish
 published: true

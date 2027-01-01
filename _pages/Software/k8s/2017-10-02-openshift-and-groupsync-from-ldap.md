@@ -1,4 +1,6 @@
 ---
+redirect_from:
+- /Software/2017-10-02-openshift-and-groupsync-from-ldap.html
 layout: page
 status: publish
 published: true
